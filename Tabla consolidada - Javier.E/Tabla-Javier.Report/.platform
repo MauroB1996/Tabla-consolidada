@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Tabla-Javier"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "52963c93-f206-4d0b-879c-7a29409b3df4"
+  }
+}

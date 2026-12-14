@@ -1,0 +1,361 @@
+table actividades_por_recurso_demo_completo
+	lineageTag: 9f9d6e84-4a9a-4cc1-996d-aa5d7282b624
+
+	column IdRegistro
+		dataType: int64
+		formatString: 0
+		lineageTag: a06391b0-72cd-4594-b407-6dcc563d99f0
+		summarizeBy: sum
+		sourceColumn: IdRegistro
+
+		annotation SummarizationSetBy = Automatic
+
+	column FechaDesde
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 83b3ba94-46e4-4b88-b49d-a84b1960581c
+		summarizeBy: none
+		sourceColumn: FechaDesde
+
+		variation Variación
+			isDefault
+			relationship: 62b14ecf-9ef6-40bb-b184-99f6ac62f88a
+			defaultHierarchy: LocalDateTable_aa45f834-7e9a-4502-980b-74fcd1453986.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column FechaHasta
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 8c50cfaa-afec-49b8-a7c7-2d039909061c
+		summarizeBy: none
+		sourceColumn: FechaHasta
+
+		variation Variación
+			isDefault
+			relationship: 5744cb71-8ffe-4fb1-91cf-02110a540c80
+			defaultHierarchy: LocalDateTable_039cd31d-80be-44a4-9ea6-808fc1c28d2d.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column FechaCorte
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 47f012f0-9f7d-4999-acf8-13621035fb40
+		summarizeBy: none
+		sourceColumn: FechaCorte
+
+		variation Variación
+			isDefault
+			relationship: fecce8f6-ce7f-4933-bfcc-a5703060bf69
+			defaultHierarchy: LocalDateTable_825afdcf-60fe-471c-8442-f1fb309232f6.'Jerarquía de fechas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Comercial
+		dataType: string
+		lineageTag: 17e6a386-a755-4cf8-bd88-c35f9ffd841e
+		summarizeBy: none
+		sourceColumn: Comercial
+
+		annotation SummarizationSetBy = Automatic
+
+	column Notas_Cantidad
+		dataType: int64
+		formatString: 0
+		lineageTag: 3731aabc-efb1-462c-a30e-9769fa617acf
+		summarizeBy: sum
+		sourceColumn: Notas_Cantidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column Notas_Puntos
+		dataType: int64
+		formatString: 0
+		lineageTag: fdd93b14-d699-4ef5-98ea-4f3c89bdf63a
+		summarizeBy: sum
+		sourceColumn: Notas_Puntos
+
+		annotation SummarizationSetBy = Automatic
+
+	column Contactos_Cantidad
+		dataType: int64
+		formatString: 0
+		lineageTag: 1c4b6c2b-b9a1-4e61-9fc1-7dee9b6a1266
+		summarizeBy: sum
+		sourceColumn: Contactos_Cantidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column Contactos_Puntos
+		dataType: int64
+		formatString: 0
+		lineageTag: be280c0a-e9aa-4efa-b4ff-3ae9ff9473ef
+		summarizeBy: sum
+		sourceColumn: Contactos_Puntos
+
+		annotation SummarizationSetBy = Automatic
+
+	column Cursos_Vinculacion_Cantidad
+		dataType: int64
+		formatString: 0
+		lineageTag: 18288625-67a7-4e6c-9233-0b94201f80a1
+		summarizeBy: sum
+		sourceColumn: Cursos_Vinculacion_Cantidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column Cursos_Vinculacion_Puntos
+		dataType: int64
+		formatString: 0
+		lineageTag: 358af0db-d961-4414-aad4-4fbec2b666e0
+		summarizeBy: sum
+		sourceColumn: Cursos_Vinculacion_Puntos
+
+		annotation SummarizationSetBy = Automatic
+
+	column Emails_Cantidad
+		dataType: int64
+		formatString: 0
+		lineageTag: 95875381-417e-421b-a23b-c5d78c2821a9
+		summarizeBy: sum
+		sourceColumn: Emails_Cantidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column Emails_Puntos
+		dataType: int64
+		formatString: 0
+		lineageTag: e7213b45-5341-4595-8563-ef5114b3ae64
+		summarizeBy: sum
+		sourceColumn: Emails_Puntos
+
+		annotation SummarizationSetBy = Automatic
+
+	column Empresas_Cantidad
+		dataType: int64
+		formatString: 0
+		lineageTag: 3014915c-74d0-42d9-a728-b20acdfdb8fe
+		summarizeBy: sum
+		sourceColumn: Empresas_Cantidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column Empresas_Puntos
+		dataType: int64
+		formatString: 0
+		lineageTag: dcc12907-7581-4d6f-9655-a680b211395e
+		summarizeBy: sum
+		sourceColumn: Empresas_Puntos
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tareas_Cantidad
+		dataType: int64
+		formatString: 0
+		lineageTag: d8a47d41-a9aa-414b-8bd8-2ff4a2e2ffb9
+		summarizeBy: sum
+		sourceColumn: Tareas_Cantidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column Tareas_Puntos
+		dataType: int64
+		formatString: 0
+		lineageTag: fc14eb0a-c0d5-4f09-a195-4a42c444cd2a
+		summarizeBy: sum
+		sourceColumn: Tareas_Puntos
+
+		annotation SummarizationSetBy = Automatic
+
+	column Facturas_Cantidad
+		dataType: int64
+		formatString: 0
+		lineageTag: 15bcd06c-25bd-4e40-96c7-e54f2d8beeee
+		summarizeBy: sum
+		sourceColumn: Facturas_Cantidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column Facturas_Puntos
+		dataType: int64
+		formatString: 0
+		lineageTag: 1343dae5-0048-4dc7-b990-cabd40749ad1
+		summarizeBy: sum
+		sourceColumn: Facturas_Puntos
+
+		annotation SummarizationSetBy = Automatic
+
+	column Citas_Cantidad
+		dataType: int64
+		formatString: 0
+		lineageTag: 4ffd287a-0275-41af-9a57-516c1ef03d5a
+		summarizeBy: sum
+		sourceColumn: Citas_Cantidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column Citas_Puntos
+		dataType: int64
+		formatString: 0
+		lineageTag: b9a0ad86-efd1-4a7f-9e63-89a8c983f07b
+		summarizeBy: sum
+		sourceColumn: Citas_Puntos
+
+		annotation SummarizationSetBy = Automatic
+
+	column Clientes_Potenciales_Cantidad
+		dataType: int64
+		formatString: 0
+		lineageTag: b73fb8fe-22c1-468e-8047-b23fc333d3dd
+		summarizeBy: sum
+		sourceColumn: Clientes_Potenciales_Cantidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column Clientes_Potenciales_Puntos
+		dataType: int64
+		formatString: 0
+		lineageTag: bb1b17fc-1cf7-4cb8-bb7f-0beedd182555
+		summarizeBy: sum
+		sourceColumn: Clientes_Potenciales_Puntos
+
+		annotation SummarizationSetBy = Automatic
+
+	column Cursos_Calendario_Cantidad
+		dataType: int64
+		formatString: 0
+		lineageTag: 77c81055-4898-4214-b954-d57ed236d20b
+		summarizeBy: sum
+		sourceColumn: Cursos_Calendario_Cantidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column Cursos_Calendario_Puntos
+		dataType: int64
+		formatString: 0
+		lineageTag: 863d5680-68fd-4295-b48e-c68dd6bf29dd
+		summarizeBy: sum
+		sourceColumn: Cursos_Calendario_Puntos
+
+		annotation SummarizationSetBy = Automatic
+
+	column Contratos_Licenciamiento_Cantidad
+		dataType: int64
+		formatString: 0
+		lineageTag: 629fff2a-6b7b-4540-94b0-3bfa627018a6
+		summarizeBy: sum
+		sourceColumn: Contratos_Licenciamiento_Cantidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column Contratos_Licenciamiento_Puntos
+		dataType: int64
+		formatString: 0
+		lineageTag: 01b2a8cc-d689-4f82-9c6d-8096151d6f0a
+		summarizeBy: sum
+		sourceColumn: Contratos_Licenciamiento_Puntos
+
+		annotation SummarizationSetBy = Automatic
+
+	column Oportunidades_Creadas_Cantidad
+		dataType: int64
+		formatString: 0
+		lineageTag: 22f5972a-0d87-4219-9073-4928a09a1f8f
+		summarizeBy: sum
+		sourceColumn: Oportunidades_Creadas_Cantidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column Oportunidades_Creadas_Puntos
+		dataType: int64
+		formatString: 0
+		lineageTag: 68640fbf-ced4-4ab3-a3ec-af8f059ee720
+		summarizeBy: sum
+		sourceColumn: Oportunidades_Creadas_Puntos
+
+		annotation SummarizationSetBy = Automatic
+
+	column Contratos_Servicio_Cantidad
+		dataType: int64
+		formatString: 0
+		lineageTag: 4edd7e47-1b55-42ce-aad7-53508ca5cc84
+		summarizeBy: sum
+		sourceColumn: Contratos_Servicio_Cantidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column Contratos_Servicio_Puntos
+		dataType: int64
+		formatString: 0
+		lineageTag: 05f153d7-ddda-470c-b3d4-36c257ed6bcc
+		summarizeBy: sum
+		sourceColumn: Contratos_Servicio_Puntos
+
+		annotation SummarizationSetBy = Automatic
+
+	column Oportunidades_Ganadas_Cantidad
+		dataType: int64
+		formatString: 0
+		lineageTag: b3d0ded6-b37c-4bda-a042-0077218acca7
+		summarizeBy: sum
+		sourceColumn: Oportunidades_Ganadas_Cantidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column Oportunidades_Ganadas_Puntos
+		dataType: int64
+		formatString: 0
+		lineageTag: 235debb3-1793-43d8-beb8-086d3d503e16
+		summarizeBy: sum
+		sourceColumn: Oportunidades_Ganadas_Puntos
+
+		annotation SummarizationSetBy = Automatic
+
+	column Total_Cantidad_Detalle
+		dataType: int64
+		formatString: 0
+		lineageTag: ff88fdce-96bc-4a68-b237-d90717d3602c
+		summarizeBy: sum
+		sourceColumn: Total_Cantidad_Detalle
+
+		annotation SummarizationSetBy = Automatic
+
+	column Total_Puntos
+		dataType: int64
+		formatString: 0
+		lineageTag: e29f0864-67ae-4100-9904-fd00bb83f61f
+		summarizeBy: sum
+		sourceColumn: Total_Puntos
+
+		annotation SummarizationSetBy = Automatic
+
+	column EsDemo
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: d0fd764a-5bc7-46f5-896c-b45a435e42fe
+		summarizeBy: none
+		sourceColumn: EsDemo
+
+		annotation SummarizationSetBy = Automatic
+
+	partition actividades_por_recurso_demo_completo = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents("C:\Users\Mauro\Desktop\Fabric App - Tabla consolidada (Javier.E)\actividades_por_recurso_demo_completo.csv"),[Delimiter=",", Columns=36, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Encabezados promovidos" = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    #"Tipo cambiado" = Table.TransformColumnTypes(#"Encabezados promovidos",{{"IdRegistro", Int64.Type}, {"FechaDesde", type date}, {"FechaHasta", type date}, {"FechaCorte", type date}, {"Comercial", type text}, {"Notas_Cantidad", Int64.Type}, {"Notas_Puntos", Int64.Type}, {"Contactos_Cantidad", Int64.Type}, {"Contactos_Puntos", Int64.Type}, {"Cursos_Vinculacion_Cantidad", Int64.Type}, {"Cursos_Vinculacion_Puntos", Int64.Type}, {"Emails_Cantidad", Int64.Type}, {"Emails_Puntos", Int64.Type}, {"Empresas_Cantidad", Int64.Type}, {"Empresas_Puntos", Int64.Type}, {"Tareas_Cantidad", Int64.Type}, {"Tareas_Puntos", Int64.Type}, {"Facturas_Cantidad", Int64.Type}, {"Facturas_Puntos", Int64.Type}, {"Citas_Cantidad", Int64.Type}, {"Citas_Puntos", Int64.Type}, {"Clientes_Potenciales_Cantidad", Int64.Type}, {"Clientes_Potenciales_Puntos", Int64.Type}, {"Cursos_Calendario_Cantidad", Int64.Type}, {"Cursos_Calendario_Puntos", Int64.Type}, {"Contratos_Licenciamiento_Cantidad", Int64.Type}, {"Contratos_Licenciamiento_Puntos", Int64.Type}, {"Oportunidades_Creadas_Cantidad", Int64.Type}, {"Oportunidades_Creadas_Puntos", Int64.Type}, {"Contratos_Servicio_Cantidad", Int64.Type}, {"Contratos_Servicio_Puntos", Int64.Type}, {"Oportunidades_Ganadas_Cantidad", Int64.Type}, {"Oportunidades_Ganadas_Puntos", Int64.Type}, {"Total_Cantidad_Detalle", Int64.Type}, {"Total_Puntos", Int64.Type}, {"EsDemo", type logical}})
+				in
+				    #"Tipo cambiado"
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

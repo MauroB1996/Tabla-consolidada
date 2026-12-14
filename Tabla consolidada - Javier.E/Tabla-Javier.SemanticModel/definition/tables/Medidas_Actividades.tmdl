@@ -1,0 +1,73 @@
+/// Medidas para mostrar actividades por recurso con formato cantidad (puntos).
+table Medidas_Actividades
+	lineageTag: f048c1c2-ee98-424c-b67f-0b3dedb0d59f
+
+	/// Notas: cantidad (puntos).
+	measure Notas = FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Notas_Cantidad]), 0), "0") & " (" & FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Notas_Puntos]), 0), "0") & ")"
+		lineageTag: f4825990-5db6-498f-97e5-896026b019b5
+
+	/// Contactos: cantidad (puntos).
+	measure Contactos = FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Contactos_Cantidad]), 0), "0") & " (" & FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Contactos_Puntos]), 0), "0") & ")"
+		lineageTag: 55af77ac-053a-4468-8c79-08538957bda7
+
+	/// Cursos Vinculación: cantidad (puntos).
+	measure 'Cursos Vinculación' = FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Cursos_Vinculacion_Cantidad]), 0), "0") & " (" & FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Cursos_Vinculacion_Puntos]), 0), "0") & ")"
+		lineageTag: b10928c5-a69f-490b-882b-6af5669710fc
+
+	/// Emails: cantidad (puntos).
+	measure Emails = FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Emails_Cantidad]), 0), "0") & " (" & FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Emails_Puntos]), 0), "0") & ")"
+		lineageTag: 9d491761-b612-4730-acd4-0ae28f4d5fb3
+
+	/// Empresas: cantidad (puntos).
+	measure Empresas = FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Empresas_Cantidad]), 0), "0") & " (" & FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Empresas_Puntos]), 0), "0") & ")"
+		lineageTag: 92c95d62-f0cf-4311-b5c8-c5d8b293f8ca
+
+	/// Tareas: cantidad (puntos).
+	measure Tareas = FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Tareas_Cantidad]), 0), "0") & " (" & FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Tareas_Puntos]), 0), "0") & ")"
+		lineageTag: d8831de5-aae6-4315-990e-8e70c11b776c
+
+	/// Facturas: cantidad (puntos).
+	measure Facturas = FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Facturas_Cantidad]), 0), "0") & " (" & FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Facturas_Puntos]), 0), "0") & ")"
+		lineageTag: 84f7630a-c721-42c9-a52c-bcea25a85583
+
+	/// Citas: cantidad (puntos).
+	measure Citas = FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Citas_Cantidad]), 0), "0") & " (" & FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Citas_Puntos]), 0), "0") & ")"
+		lineageTag: 79554487-b2b3-41f6-a2f2-ea15eeaa1933
+
+	/// Clientes potenciales: cantidad (puntos).
+	measure 'Clientes potenciales' = FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Clientes_Potenciales_Cantidad]), 0), "0") & " (" & FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Clientes_Potenciales_Puntos]), 0), "0") & ")"
+		lineageTag: d564ab8a-de00-4f7b-a09f-f2089bf426c8
+
+	/// Cursos calendario: cantidad (puntos).
+	measure 'Cursos calendario' = FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Cursos_Calendario_Cantidad]), 0), "0") & " (" & FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Cursos_Calendario_Puntos]), 0), "0") & ")"
+		lineageTag: e1171274-369b-4a2b-929f-96b5fee9fd7b
+
+	/// Contratos de licenciamiento: cantidad (puntos).
+	measure 'Contratos de licenciamiento' = FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Contratos_Licenciamiento_Cantidad]), 0), "0") & " (" & FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Contratos_Licenciamiento_Puntos]), 0), "0") & ")"
+		lineageTag: fd3de7a4-827f-40bb-b3d6-ac4ffdf05fb6
+
+	/// Oportunidades creadas: cantidad (puntos).
+	measure 'Oportunidades creadas' = FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Oportunidades_Creadas_Cantidad]), 0), "0") & " (" & FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Oportunidades_Creadas_Puntos]), 0), "0") & ")"
+		lineageTag: 420bda5a-d18b-4d0c-a849-86ad52dcb756
+
+	/// Contratos de Servicio: cantidad (puntos).
+	measure 'Contratos de Servicio' = FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Contratos_Servicio_Cantidad]), 0), "0") & " (" & FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Contratos_Servicio_Puntos]), 0), "0") & ")"
+		lineageTag: a88a5610-6840-4f8a-8c1b-bdb2782551cf
+
+	/// Oportunidades ganadas: cantidad (puntos).
+	measure 'Oportunidades ganadas' = FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Oportunidades_Ganadas_Cantidad]), 0), "0") & " (" & FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Oportunidades_Ganadas_Puntos]), 0), "0") & ")"
+		lineageTag: 391ed856-86eb-4058-a07f-76b6dad282fa
+
+	/// Total: cantidad total (puntos totales).
+	measure Total = FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Total_Cantidad_Detalle]), 0), "0") & " (" & FORMAT(COALESCE(SUM('actividades_por_recurso_demo_completo'[Total_Puntos]), 0), "0") & ")"
+		lineageTag: 56206587-3cf7-49fd-848a-3e4e794ff910
+
+	column Orden
+		lineageTag: 8ac03cb7-48e8-4744-ad2a-f5421bbcf2f9
+		isNameInferred
+		sourceColumn: [Orden]
+
+	partition Medidas_Actividades = calculated
+		mode: import
+		source = ROW("Orden", 1)
+

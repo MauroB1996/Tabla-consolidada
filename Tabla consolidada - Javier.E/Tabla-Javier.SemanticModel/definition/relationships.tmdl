@@ -1,0 +1,15 @@
+relationship 62b14ecf-9ef6-40bb-b184-99f6ac62f88a
+	joinOnDateBehavior: datePartOnly
+	fromColumn: actividades_por_recurso_demo_completo.FechaDesde
+	toColumn: LocalDateTable_aa45f834-7e9a-4502-980b-74fcd1453986.Date
+
+relationship 5744cb71-8ffe-4fb1-91cf-02110a540c80
+	joinOnDateBehavior: datePartOnly
+	fromColumn: actividades_por_recurso_demo_completo.FechaHasta
+	toColumn: LocalDateTable_039cd31d-80be-44a4-9ea6-808fc1c28d2d.Date
+
+relationship fecce8f6-ce7f-4933-bfcc-a5703060bf69
+	joinOnDateBehavior: datePartOnly
+	fromColumn: actividades_por_recurso_demo_completo.FechaCorte
+	toColumn: LocalDateTable_825afdcf-60fe-471c-8442-f1fb309232f6.Date
+

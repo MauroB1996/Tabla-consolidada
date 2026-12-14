@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Tabla-Javier"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "a1174f68-28ba-41d0-9ea8-3b7c97a34b3d"
+  }
+}
